@@ -2,7 +2,7 @@
 
 # Rotation
 
-The engine does not have any support for rotating sweeping, it cannot detect collisions when you use `Set Actor Rotation` and enable `bSweep`, nor any other method of rotation.
+The engine does not have any support for rotation sweeping, it cannot detect collisions when you use `Set Actor Rotation` and enable `bSweep`, nor any other method of rotation.
 
 Custom rotation logic needs to be written from scratch to handle this if it is required.
 
